@@ -11,9 +11,9 @@
     "test:install": "playwright install chromium"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.0",
-    "@tailwindcss/cli": "^4.3.3",
-    "sharp": "^0.35.5",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.1.8"
   }
 }
